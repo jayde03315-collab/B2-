@@ -1,0 +1,6 @@
+{
+  "name": "Barkwell Studio",
+  "description": "Premium dog wellness business in Leicester, UK specializing in helping dogs live lighter, healthier, and happier lives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
